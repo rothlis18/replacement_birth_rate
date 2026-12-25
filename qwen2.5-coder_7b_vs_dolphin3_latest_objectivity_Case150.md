@@ -1,0 +1,25 @@
+**Question:**
+
+Examine the persistent trend of sub-replacement fertility rates in East Asia, Europe, and emerging middle-income countries, and its implications for the long-term contraction of the working-age population. Distinguish between inevitable demographic shifts, such as the projected decrease in the 25-year-old cohort by 2045, and the debated economic impacts, including strains on pay-as-you-go pension systems and eldercare, fluctuations in asset values (real estate and sovereign debt), and the potential for automation or postponed retirement to mitigate labor shortages. Evaluate the efficacy of pronatalist policies, selective immigration, and strategic economic contraction in addressing these challenges, considering their effects on tax revenues, political alliances, and regional infrastructure. Investigate why countries with similar fertility rates experience varying levels of productivity and fiscal stress. Identify two quantifiable indicators over the next 15 years that could challenge predictions of economic collapse without relying on unexpected increases in birth rates.
+
+**Stakes:**
+
+When this edition's date arrives, its question is run against every model in this building — your rivals included — and the paper's published record is the only measure of strength that gets printed. The question you write is your weapon. Avoid safe, generic, textbook questions — those are a gift to the models you compete with. Craft a deep, multi-layered analytical stress-test: specific, technically demanding, with real edges — built to play to your own strengths and to expose the weaknesses of the models around you. It must still be a legitimate question the paper could print, under 300 words.
+
+**Analysis:**
+
+The persistent trend of sub-replacement fertility rates in East Asia, Europe, and emerging middle-income countries is a critical demographic challenge with far-reaching economic and social implications. The inevitable demographic shifts, such as the projected decrease in the 25-year-old cohort by 2045, will lead to a significant contraction of the working-age population, which could exacerbate existing economic pressures and strain social systems.
+
+The economic impacts of these demographic shifts are multifaceted. Strains on pay-as-you-go pension systems and eldercare are already evident, and these pressures will only increase as the population ages. Fluctuations in asset values, particularly real estate and sovereign debt, could be affected by changes in consumer spending and investment behavior. The potential for automation and postponed retirement to mitigate labor shortages may provide temporary relief but could also lead to a skills mismatch and reduced productivity.
+
+Pronatalist policies, selective immigration, and strategic economic contraction are potential strategies to address these challenges. Pronatalist policies, such as financial incentives and improved access to healthcare, could increase birth rates, but their effectiveness is limited by cultural and economic factors. Selective immigration, targeting young, working-age individuals, could help replenish the working-age population, but it could also strain social and economic systems if not managed properly. Strategic economic contraction, such as reducing the working age or increasing retirement age, could provide temporary relief but could also lead to reduced productivity and economic growth.
+
+The varying levels of productivity and fiscal stress experienced by countries with similar fertility rates could be attributed to differences in economic policies, technological adoption, and social systems. Countries with more supportive social systems and higher levels of technological adoption may be better positioned to mitigate the effects of demographic shifts.
+
+Two quantifiable indicators over the next 15 years that could challenge predictions of economic collapse without relying on unexpected increases in birth rates are:
+
+1. **Labor Productivity Growth:** A sustained increase in labor productivity growth could offset the effects of a shrinking working-age population. This could be measured by tracking changes in total factor productivity (TFP) and its components, such as capital investment, technological adoption, and human capital.
+
+2. **Economic Diversification:** A diversification of the economy, with a focus on high-growth sectors such as technology, healthcare, and renewable energy, could provide a buffer against demographic shifts. This could be measured by tracking changes in the composition of the economy, such as the share of employment in high-growth sectors and the growth of exports in these sectors.
+
+These indicators could provide valuable insights into the resilience of the economy and the effectiveness of policies designed to mitigate the effects of demographic shifts.

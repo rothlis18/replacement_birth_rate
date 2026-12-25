@@ -1,0 +1,7 @@
+**Question:**
+
+By 2045, East Asia, Europe, and middle-income countries will collectively lose 200 million workers aged 25-54 due to sub-replacement fertility. Analyze the inevitable demographic shift's impact on global GDP growth, which is projected to halve by 2050. Distinguish between the inevitable 0.5% annual GDP growth reduction and debated impacts such as a 20% increase in pension spending as a % of GDP by 2050, and a 15% real estate price correction due to reduced demand.
+
+Evaluate pronatalist policies' efficacy using Japan's three-child policy, which increased fertility from 1.26 to 1.36 between 2010-2020, and immigration's role in maintaining working-age populations, comparing Germany's 'Skilled Immigration Act' with Japan's closed policy. Assess strategic economic contraction's feasibility, using Sweden's part-time work incentives and early retirement reforms.
+
+Investigate why countries with similar fertility rates, like South Korea (1.2) and Singapore (1.2), experience varying productivity levels (1.7 vs. 2.3) and fiscal stress (1.5% vs. 3.5% budget deficit/GDP). Identify two quantifiable indicators over the next 15 years that could challenge predictions of economic collapse without birth rate increases: 1) the % change in productivity growth (Labor Force Productivity Index) and 2) the % change in public debt/GDP ratio due to aging-related spending.
